@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/menu_drawer_menu.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/layout_fragment_music.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/layout/fragment_music.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/xml_backup_rules.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/layout_fragment_home.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/xml_data_extraction_rules.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/drawable_ic_launcher_background.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/layout_fragment_map.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/layout_activity_main.xml.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elad.maayan.servicedemo.app-debug-40:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "elad.maayan.servicedemo.app-main-42:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    }
+]

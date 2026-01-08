@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnStop
+id drawer_layout
+id fragment_container
+id nav_map
+id nav_music
+id nav_view
+id toolbar
+id webViewMap
+layout activity_main
+layout fragment_home
+layout fragment_map
+layout fragment_music
+menu drawer_menu
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string hello_blank_fragment
+string navigation_drawer_close
+string navigation_drawer_open
+style Base.Theme.ServiceDemo
+style Theme.ServiceDemo
+xml backup_rules
+xml data_extraction_rules
